@@ -6,8 +6,7 @@ import PackageDescription
 let package = Package(
     name: "IroiroUI",
     platforms: [
-        .iOS(.v18),
-        .macOS(.v15),
+        .iOS(.v17),
     ],
     products: [
         .library(
